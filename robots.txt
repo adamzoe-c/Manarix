@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://manarix.eu/sitemap.xml
+Sitemap: https://manarix.net/sitemap.xml
