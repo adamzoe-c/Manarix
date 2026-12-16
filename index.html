@@ -342,11 +342,23 @@ footer a.soc{display:flex;margin-bottom:0}
 }
 
 /* pitch + cta band */
-.pitch .lines{margin-top:40px;border-top:1px solid var(--line)}
-.pitch .line{padding:20px 0;border-bottom:1px solid var(--line);font-family:var(--display);font-weight:700;font-size:clamp(1.2rem,2.7vw,1.85rem);line-height:1.2;letter-spacing:-.01em}
-.pitch .line span{color:var(--blue2)}
 .pitch .perks{display:grid;grid-template-columns:repeat(3,1fr);gap:0 36px;margin-top:48px}
 .pitch .after{margin-top:30px;color:var(--muted);font-size:.95rem;max-width:60ch}
+.pitch .signals{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.pitch .signal{border:1px solid var(--card-line,var(--line));border-radius:14px;background:var(--card2);padding:20px 18px 22px;display:flex;flex-direction:column;gap:14px}
+.pitch .sig-ic{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:var(--blue2);background:rgba(47,107,255,.14);box-shadow:0 0 0 1px rgba(91,140,255,.22) inset}
+.pitch .signal p{margin:0;display:flex;flex-direction:column;gap:6px}
+.pitch .signal b{font-family:var(--display);font-weight:700;font-size:1.05rem;line-height:1.25;color:var(--strong);letter-spacing:-.005em}
+.pitch .signal span{color:var(--muted);font-size:.93rem;line-height:1.5}
+.pitch .callout{margin-top:20px;border:1px solid var(--opento-line);background:linear-gradient(135deg,rgba(47,107,255,.18),rgba(47,107,255,.04));border-radius:14px;padding:22px 26px;font-family:var(--display);font-weight:700;font-size:clamp(1.25rem,2.8vw,1.8rem);line-height:1.2;letter-spacing:-.01em;color:var(--strong)}
+.pitch .callout span{color:var(--blue2)}
+.pitch .perks{margin-top:64px;padding-top:8px}
+.pitch .num{display:block;font-size:.78rem;font-weight:600;letter-spacing:.18em;color:var(--blue2);margin-bottom:10px}
+.pitch .actions{margin-top:20px}
+.pitch .after{margin-top:18px;font-size:.88rem}
+:root[data-theme="light"] .pitch .signal{box-shadow:0 1px 2px rgba(15,23,42,.05),0 10px 26px rgba(15,23,42,.06)}
+@media(max-width:860px){.pitch .signals{grid-template-columns:repeat(2,1fr);gap:12px}.pitch .signal{padding:16px 14px 18px}.pitch .callout{padding:18px 18px}.pitch .perks{margin-top:44px}}
+@media(max-width:380px){.pitch .signals{grid-template-columns:1fr}}
 .cta-band .box{border:1px solid var(--opento-line);background:linear-gradient(135deg,rgba(47,107,255,.18),rgba(47,107,255,.03));border-radius:16px;padding:48px 32px}
 .cta-band .box .actions{margin-top:24px}
 @media(max-width:860px){.pitch .perks{grid-template-columns:1fr}.cta-band .box{padding:34px 22px}}
@@ -381,6 +393,30 @@ footer a.soc{display:flex;margin-bottom:0}
   :root[data-theme="light"] .hero-art.has-img img{-webkit-mask-image:none;mask-image:none}
 }
 
+.soon-note{font-size:.85rem;color:var(--muted);align-self:center;margin-left:4px}
+.protect .after{margin-top:28px;color:var(--muted);font-size:.95rem;max-width:70ch}
+.protect .after a{text-decoration:underline}
+
+/* client work + testimonial */
+.client-grid{display:grid;grid-template-columns:minmax(0,520px);gap:28px;margin-top:40px;align-items:stretch}
+.client-grid.has-t{grid-template-columns:1fr 1fr}
+.project.client .shot{background:linear-gradient(135deg,#0f2a5f,#2F6BFF);color:#fff}
+.badge{display:inline-block;align-self:flex-start;background:rgba(47,107,255,.16);color:var(--blue2);font-size:.75rem;font-weight:600;padding:3px 10px;border-radius:999px;margin-bottom:2px}
+.testimonial{position:relative;overflow:hidden;border:1px solid var(--card-line,var(--line));border-radius:16px;background:linear-gradient(160deg,rgba(47,107,255,.10),transparent 55%),var(--card2);padding:44px 36px 32px;display:flex;flex-direction:column;justify-content:space-between;gap:26px;margin:0;box-shadow:0 18px 48px rgba(0,0,0,.28)}
+.testimonial::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--blue2),rgba(47,107,255,0))}
+.testimonial::after{content:"\201C";position:absolute;top:-6px;right:22px;font-family:Georgia,'Times New Roman',serif;font-size:9rem;line-height:1;color:var(--blue2);opacity:.16;pointer-events:none}
+.testimonial .t-eyebrow{font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--blue2);display:flex;align-items:center;gap:10px}
+.testimonial .t-eyebrow::after{content:"";height:1px;width:42px;background:currentColor;opacity:.5}
+.testimonial blockquote{position:relative;font-family:Georgia,'Iowan Old Style','Palatino Linotype',serif;font-style:italic;font-weight:400;font-size:clamp(1.02rem,1.5vw,1.17rem);line-height:1.7;letter-spacing:.003em;color:var(--soft2,var(--text));margin:0;text-wrap:pretty}
+.testimonial .who{display:flex;align-items:center;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:.92rem;padding-top:22px;border-top:1px solid var(--line)}
+.testimonial .avatar{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:1rem;letter-spacing:.04em;color:#fff;background:linear-gradient(135deg,#0f2a5f,var(--blue));box-shadow:0 0 0 3px rgba(91,140,255,.22)}
+.testimonial .who-text{display:flex;flex-direction:column;gap:2px;min-width:0}
+.testimonial .who[hidden]{display:none}
+.testimonial .who b{display:block;color:var(--strong);font-family:var(--display);font-size:1.04rem;font-weight:600}
+.testimonial a{color:var(--blue2);text-decoration:underline;font-size:.92rem}
+:root[data-theme="light"] .testimonial{box-shadow:0 1px 2px rgba(15,23,42,.05),0 14px 36px rgba(15,23,42,.08)}
+@media(max-width:560px){.testimonial{padding:38px 24px 26px}}
+@media(max-width:860px){.client-grid.has-t{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -402,7 +438,8 @@ footer a.soc{display:flex;margin-bottom:0}
       <ul class="menu-links">
         <li><a href="#top">Home</a></li>
         <li><a href="#visibility">Why a website</a></li>
-        <li><a href="#about">About us</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="#protection">Pay with confidence</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#work">Concept projects</a></li>
         <li><a href="portfolio.html">Portfolio</a></li>
@@ -418,8 +455,8 @@ footer a.soc{display:flex;margin-bottom:0}
         <a class="soc" data-show="phone" data-phone-link href="#" hidden></a>
         <a class="soc" data-show="whatsapp" data-wa-link href="#" target="_blank" rel="noopener" hidden>WhatsApp</a>
         <h4>Legal</h4>
-        <a class="soc" href="#cookies">Cookie policy</a>
-        <a class="soc" href="#terms">Terms and privacy</a>
+        <a class="soc" href="legal.html#cookies">Cookie policy</a>
+        <a class="soc" href="legal.html#terms">Terms and privacy</a>
         <button type="button" class="soc linkbtn" data-cookie-settings>Cookie settings</button>
       </div>
     </div>
@@ -481,39 +518,23 @@ footer a.soc{display:flex;margin-bottom:0}
     <div class="wrap">
       <h2>Your next customer is searching right now.</h2>
       <p class="lead">Before people call, visit or buy, they look you up online. A proper website makes sure they find you first, and trust you when they do.</p>
-      <div class="lines">
-        <p class="line">No website? <span>Someone else gets the customer who was looking for you.</span></p>
-        <p class="line">A social page is rented space. <span>A website is yours.</span></p>
-        <p class="line">Your website works at 3 a.m., <span>while you sleep.</span></p>
-        <p class="line">People judge a business in seconds. <span>Make those seconds count.</span></p>
-        <p class="line">From €200, <span>one new customer can pay for it.</span></p>
+      <div class="signals">
+        <div class="signal"><span class="sig-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.2-4.2"/></svg></span><p><b>No website?</b><span>Someone else gets the customer who was looking for you.</span></p></div>
+        <div class="signal"><span class="sig-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></svg></span><p><b>A social page is rented space.</b><span>A website is yours.</span></p></div>
+        <div class="signal"><span class="sig-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg></span><p><b>Your website works at 3 a.m.,</b><span>while you sleep.</span></p></div>
+        <div class="signal"><span class="sig-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7"/><path d="M12 13.5V9.5M9.5 3h5M12 3v3M19 6l-1.5 1.5"/></svg></span><p><b>People judge a business in seconds.</b><span>Make those seconds count.</span></p></div>
       </div>
+      <p class="callout"><b>From €200,</b> <span>one new customer can pay for it.</span></p>
       <div class="perks">
-        <div class="item"><h3>Be found</h3><p>Customers search on Google and maps before they choose. We set up the SEO basics so your business can show up.</p></div>
-        <div class="item"><h3>Look trusted</h3><p>A clear, professional website shows you are a real business that takes its work seriously.</p></div>
-        <div class="item"><h3>Get more inquiries</h3><p>A contact form, a map and clear next steps turn visitors into messages and bookings.</p></div>
+        <div class="item"><span class="num">01</span><h3>Be found</h3><p>Customers search on Google and maps before they choose. We set up the SEO basics so your business can show up.</p></div>
+        <div class="item"><span class="num">02</span><h3>Look trusted</h3><p>A clear, professional website shows you are a real business that takes its work seriously.</p></div>
+        <div class="item"><span class="num">03</span><h3>Get more inquiries</h3><p>A contact form, a map and clear next steps turn visitors into messages and bookings.</p></div>
       </div>
       <div class="actions">
         <a class="btn" href="#contact">Get my website</a>
         <a class="btn ghost" href="#pricing">See pricing</a>
       </div>
       <p class="after">Not sure yet? Send an inquiry. We reply within one working day and recommend the right package for your business.</p>
-    </div>
-  </section>
-
-  <section class="why alt" id="about">
-    <div class="wrap">
-      <h2>About us</h2>
-      <div class="grid">
-        <div>
-          <p>Manarix builds simple websites for small businesses and sole traders. We start with your business and your customers. What do you offer, who needs it, and what should a visitor do next? Every page has a clear job.</p>
-        </div>
-        <div>
-          <p>Every inquiry is answered personally. We design and build every site ourselves, so you deal directly with the people doing the work, with no account managers and no agency overhead.</p>
-          <p>We're also open to work opportunities. If you have a role or collaboration in mind, send us a message.</p>
-          <a href="#pricing">See the packages</a>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -525,6 +546,24 @@ footer a.soc{display:flex;margin-bottom:0}
         <div class="item"><h3>Business websites</h3><p>From a one-page site to a ten-page website, with a mobile-friendly layout, contact form, map and social links.</p></div>
         <div class="item"><h3>Shops and bookings</h3><p>Sell products or take bookings directly through your site, with payment integration set up for you.</p></div>
         <div class="item"><h3>Search basics and analytics</h3><p>On-page SEO such as titles, descriptions and a sitemap, plus analytics so you can see who visits.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="client-work">
+    <div class="wrap">
+      <h2>Client work</h2>
+      <p class="lead">Websites we have built for real clients.</p>
+      <div class="client-grid">
+        <article class="project client">
+          <div class="shot"><span class="shot-name">Al-Tayseer</span><iframe src="https://www.altayseerdo.org" title="Live preview of the Al-Tayseer Organization website" loading="lazy" tabindex="-1" sandbox="allow-scripts allow-same-origin" referrerpolicy="no-referrer"></iframe></div>
+          <div class="body"><span class="badge">Client project</span><span class="meta">Organization website</span><h3><a class="stretch" href="https://www.altayseerdo.org" target="_blank" rel="noopener">Al-Tayseer Organization</a></h3><p>A website designed and built for Al-Tayseer Organization.</p><div class="card-foot"><span class="go" aria-hidden="true">Visit live site ↗</span></div></div>
+        </article>
+        <figure class="testimonial" data-show="testimonial" hidden>
+          <span class="t-eyebrow">Client feedback</span>
+          <blockquote data-t="quote"></blockquote>
+          <figcaption class="who"><span class="avatar" data-t="initials" aria-hidden="true"></span><span class="who-text"><b data-t="name"></b><span data-t="role"></span> <a data-t="review" href="#" target="_blank" rel="noopener" hidden>Read the review on Google ↗</a></span></figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -600,12 +639,7 @@ footer a.soc{display:flex;margin-bottom:0}
         <table>
           <tr><td>Deposit to start</td><td>50% of package price</td></tr>
           <tr><td>Balance</td><td>Due on launch</td></tr>
-          <tr><td>Pay by</td><td><div class="paycards">
-            <span class="pay soon" role="img" aria-label="Visa (coming soon)" title="Coming soon"><svg viewBox="0 0 70 46" aria-hidden="true"><text x="35" y="30" text-anchor="middle" font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-style="italic" font-size="22" letter-spacing="-1" fill="#1A1F71">VISA</text></svg></span>
-            <span class="pay soon" role="img" aria-label="Mastercard (coming soon)" title="Coming soon"><svg viewBox="0 0 70 46" aria-hidden="true"><defs><clipPath id="mcClip"><circle cx="28" cy="23" r="13"/></clipPath></defs><circle cx="28" cy="23" r="13" fill="#EB001B"/><circle cx="42" cy="23" r="13" fill="#F79E1B"/><circle cx="42" cy="23" r="13" fill="#FF5F00" clip-path="url(#mcClip)"/></svg></span>
-            <span class="pay soon" role="img" aria-label="PayPal (coming soon)" title="Coming soon"><svg viewBox="0 0 70 46" aria-hidden="true"><text x="35" y="29" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-style="italic" font-size="17"><tspan fill="#003087">Pay</tspan><tspan fill="#009CDE">Pal</tspan></text></svg></span>
-            <span class="pay" role="img" aria-label="Bank transfer"><svg viewBox="0 0 70 46" aria-hidden="true"><g fill="none" stroke="#1B2A41" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M35 6 50 14H20Z"/><path d="M24 17v11M31 17v11M39 17v11M46 17v11"/><path d="M20 31h30"/></g><text x="35" y="42" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="9" fill="#1B2A41">BANK</text></svg></span>
-          </div></td></tr>
+          <tr><td>Pay by</td><td><div class="paycards"><span class="pay" role="img" aria-label="Bank transfer"><svg viewBox="0 0 70 46" aria-hidden="true"><g fill="none" stroke="#1B2A41" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M35 6 50 14H20Z"/><path d="M24 17v11M31 17v11M39 17v11M46 17v11"/><path d="M20 31h30"/></g><text x="35" y="42" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="9" fill="#1B2A41">BANK</text></svg></span><span class="soon-note">Card payments: coming soon</span></div></td></tr>
         </table>
         <div class="paycta" data-show="payment" hidden><a class="btn" data-pay-link href="#" target="_blank" rel="noopener">Pay your deposit</a><p class="fine">Enter the deposit amount agreed for your package.</p></div>
         <p class="fine">Already have an invoice? <a href="pay.html" style="text-decoration:underline">Pay by bank transfer</a>. You'll need the access code printed on your invoice.</p>
@@ -614,14 +648,30 @@ footer a.soc{display:flex;margin-bottom:0}
     </div>
   </section>
 
-  <section class="alt" id="process">
+  <section class="alt protect" id="protection">
+    <div class="wrap">
+      <h2>Pay with confidence</h2>
+      <p class="lead">Paying someone you have never met should feel safe. Here is how we make every project fair for you.</p>
+      <div class="cols3">
+        <div class="item"><h3>Everything in writing</h3><p>Before you pay anything, you get the package, price, pages and revision rounds in writing, so nothing is left to guess.</p></div>
+        <div class="item"><h3>Two payments, not one</h3><p>A 50% deposit starts the work. The balance is due only after you have seen the finished site and are happy with it.</p></div>
+        <div class="item"><h3>See it before you pay the rest</h3><p>We share a private preview link so you can review the site and use your included revisions before the final payment.</p></div>
+        <div class="item"><h3>You own the result</h3><p>Once the balance is paid, the website files and your content are yours, and we hand everything over.</p></div>
+        <div class="item"><h3>Fair refunds</h3><p>If we have not started, your deposit is refunded. If we cannot deliver the agreed work, you get back the part we did not deliver.</p></div>
+        <div class="item"><h3>A real person to talk to</h3><p>Every inquiry is answered by the people who build your site, usually within one working day, at hello@manarix.net.</p></div>
+      </div>
+      <p class="after">Bank transfers cannot be reversed like card payments, which is why we put so much care into the written scope, the private preview and a clear refund policy. Card and PayPal options are coming. Read the full <a href="legal.html#terms">terms of service</a>.</p>
+    </div>
+  </section>
+
+  <section id="process">
     <div class="wrap">
       <h2>How it works</h2>
       <ol class="steps">
         <li><h3>Inquiry</h3><p>Tell us about your business by email. We reply with the right package and the price.</p></li>
         <li><h3>Deposit</h3><p>A 50% deposit books your build slot. You send your content, photos and brief.</p></li>
         <li><h3>Build</h3><p>We build your site, share it for review and apply the revision rounds in your package.</p></li>
-        <li><h3>Launch</h3><p>The balance is due before the site goes live. Then we publish it.</p></li>
+        <li><h3>Approve and launch</h3><p>You approve the finished site and pay the balance. Then we publish it and hand everything over.</p></li>
       </ol>
     </div>
   </section>
@@ -632,6 +682,7 @@ footer a.soc{display:flex;margin-bottom:0}
       <h2>Frequently asked questions</h2>
       <div class="faq-list">
         <details><summary>How much does a website cost?</summary><p>Packages start at €200 for a one-page site and go up to €1,500 for larger shops and booking sites. You get a confirmed price before any work starts.</p></details>
+        <details><summary>What if the project stalls or I am not happy?</summary><p>You only pay the balance after you have seen and approved the finished site on a private preview. If we have not started, your deposit is refunded. If we cannot deliver the agreed work, you get back the part we did not deliver. The full details are in our <a href="legal.html#terms" style="text-decoration:underline">terms</a>.</p></details>
         <details><summary>How long does it take?</summary><p>The Starter site has a 3-day turnaround. Other packages are agreed by email. Times start once we have your content and brief.</p></details>
         <details><summary>What do I need to give you?</summary><p>Your logo if you have one, your text, photos and any links you want shown. If you are unsure, we can help you decide what to include.</p></details>
         <details><summary>How does payment work?</summary><p>A 50% deposit secures your build slot and the balance is due before launch. You can pay by bank transfer, card link or PayPal.</p></details>
@@ -659,7 +710,7 @@ footer a.soc{display:flex;margin-bottom:0}
       <h2>Tell us about your business</h2>
       <div class="grid">
         <div>
-          <p class="lead">Fill in the form and it opens a ready-written email to send. We reply within one working day, usually sooner, and confirm the right package for you by email. We are also open to work opportunities, so choose &ldquo;Work opportunity&rdquo; if that is why you are writing.</p>
+          <p class="lead">Fill in the form and it opens a ready-written email to send. We reply within one working day, usually sooner, and confirm the right package for you by email.</p>
           <ul class="details">
             <li><small>Email</small><a href="mailto:hello@manarix.net">hello@manarix.net</a></li>
             <li data-show="phone" hidden><small>Phone</small><a data-phone-link href="#"></a></li>
@@ -676,13 +727,12 @@ footer a.soc{display:flex;margin-bottom:0}
               <option>Essential (€400)</option>
               <option selected>Business (€800)</option>
               <option>Complete (from €1,000)</option>
-              <option>Work opportunity or collaboration</option>
               <option>Not sure yet</option>
             </select>
           </label>
           <label>Message <textarea name="message" required></textarea></label>
           <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-          <label class="consent"><input type="checkbox" name="consent" required> I agree that Manarix may use my details to reply to this inquiry. See the <a href="#privacy">privacy policy</a>.</label>
+          <label class="consent"><input type="checkbox" name="consent" required> I agree that Manarix may use my details to reply to this inquiry. See the <a href="legal.html#privacy">privacy policy</a>.</label>
           <button class="btn" type="submit" id="sendBtn">Send inquiry</button>
           <p class="note" id="status" role="status"></p>
         </form>
@@ -690,28 +740,6 @@ footer a.soc{display:flex;margin-bottom:0}
     </div>
   </section>
 
-  <section id="terms">
-    <div class="wrap">
-      <h2>Terms and privacy</h2>
-      <div class="legalgrid">
-        <div>
-          <h3>Terms of service</h3>
-          <p>A 50% deposit is required to book a build slot, and the remaining balance is due before the site goes live. Turnaround times are estimates and begin once your content and brief are received. Revision rounds are as listed per package; further changes are quoted separately.</p>
-          <p class="fine">Placeholder wording. Replace with terms suited to your business before going live.</p>
-        </div>
-        <div id="cookies">
-          <h3>Cookie policy</h3>
-          <p>This site uses essential cookies and local storage to work and to remember your cookie choice. Optional cookies, such as analytics, are only used if you accept them. You can change your choice any time with "Cookie settings".</p>
-          <p class="fine">Placeholder wording. Update it to match the tools you actually use.</p>
-        </div>
-        <div id="privacy">
-          <h3>Privacy policy</h3>
-          <p>Manarix is responsible for your data; contact hello@manarix.net with any privacy question. Details sent through the contact form (name, email, project details) are used only to reply to your inquiry, on the basis of your consent and to take steps you request before a contract. They are never sold, and are kept only as long as needed to handle your inquiry and any resulting project, or as the law requires. You may ask to see, correct or delete your data, withdraw consent, or complain to your national data protection authority. Optional cookies, such as analytics, are used only if you accept them.</p>
-          <p class="fine">Placeholder wording. Update it to match your actual data handling and your obligations under the data protection laws that apply to you, such as the GDPR.</p>
-        </div>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer>
@@ -721,16 +749,16 @@ footer a.soc{display:flex;margin-bottom:0}
         <a class="logo" href="#top" aria-label="Manarix home" style="margin-bottom:14px"><span class="logo-img" role="img" aria-label="Manarix"></span></a>
         <p>Affordable websites for small businesses, wherever you are.</p>
         <a href="mailto:hello@manarix.net" style="margin-top:14px">hello@manarix.net</a>
-        <a class="soc" href="https://www.instagram.com/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>Instagram</a>
+        <a class="soc" data-show="instagram" data-ig-link href="#" target="_blank" rel="noopener" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>Instagram</a>
         <a class="soc" href="https://www.linkedin.com/company/manarixinfonet/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10v8M6 6.5v.01M10.5 18v-8M10.5 13.5a3.5 3.5 0 0 1 7 0V18"/></svg>LinkedIn</a>
       </div>
       <div><h4>Services</h4><a href="#pricing">Starter</a><a href="#pricing">Essential</a><a href="#pricing">Business</a><a href="#pricing">Complete</a></div>
-      <div><h4>Company</h4><a href="#about">About</a><a href="#work">Concept projects</a><a href="portfolio.html">Portfolio</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+      <div><h4>Company</h4><a href="about.html">About</a><a href="#work">Concept projects</a><a href="portfolio.html">Portfolio</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
       <div><h4>Contact</h4><a href="mailto:hello@manarix.net">hello@manarix.net</a><a data-show="phone" data-phone-link href="#" hidden></a><a data-show="whatsapp" data-wa-link href="#" target="_blank" rel="noopener" hidden>WhatsApp</a></div>
     </div>
     <div class="legal">
       <span>© <span id="y">2026</span> Manarix.</span>
-      <span><a href="#terms">Terms</a><a href="#privacy">Privacy policy</a><a href="#cookies">Cookies</a><a href="#" data-cookie-settings>Cookie settings</a></span>
+      <span><a href="legal.html#terms">Terms</a><a href="legal.html#privacy">Privacy policy</a><a href="legal.html#cookies">Cookies</a><a href="legal.html#business">Business details</a><a href="#" data-cookie-settings>Cookie settings</a></span>
     </div>
   </div>
 </footer>
@@ -738,7 +766,7 @@ footer a.soc{display:flex;margin-bottom:0}
 <a class="wa-float" data-show="whatsapp" data-wa-link href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" hidden><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16.04 4C9.4 4 4.03 9.3 4.03 15.83c0 2.1.56 4.15 1.62 5.95L4 28l6.4-1.67a12.1 12.1 0 0 0 5.64 1.4c6.64 0 12.02-5.3 12.02-11.83C28.06 9.3 22.68 4 16.04 4Zm0 21.7c-1.8 0-3.55-.48-5.08-1.38l-.36-.21-3.8 1 1.02-3.7-.24-.38a9.6 9.6 0 0 1-1.5-5.2c0-5.3 4.4-9.6 9.96-9.6 5.55 0 9.96 4.3 9.96 9.6 0 5.3-4.4 9.87-9.96 9.87Zm5.5-7.2c-.3-.15-1.8-.88-2.07-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.96 1.18-.17.2-.35.23-.65.08-.3-.15-1.27-.46-2.42-1.46-.9-.78-1.5-1.75-1.67-2.05-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.52-.08-.15-.68-1.6-.93-2.2-.25-.57-.5-.5-.68-.5h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1-1.05 2.45s1.08 2.85 1.23 3.05c.15.2 2.1 3.2 5.1 4.5.7.3 1.27.5 1.7.62.72.22 1.37.2 1.88.12.58-.08 1.78-.72 2.03-1.42.25-.7.25-1.3.18-1.42-.08-.12-.28-.2-.58-.35Z"/></svg></a>
 
 <div class="cookie" id="cookieBar" role="dialog" aria-label="Cookie notice" hidden>
-  <p>This site uses essential cookies to work. With your permission, we may also use optional cookies to understand how visitors use the site. See the <a href="#cookies">cookie policy</a>.</p>
+  <p>This site uses essential cookies to work. With your permission, we may also use optional cookies to understand how visitors use the site. See the <a href="legal.html#cookies">cookie policy</a>.</p>
   <div class="row">
     <button class="btn" type="button" id="cookieAccept">Accept all</button>
     <button class="btn ghost" type="button" id="cookieEssential">Essential only</button>
@@ -748,10 +776,24 @@ footer a.soc{display:flex;margin-bottom:0}
 <script>
 /* ===== SITE SETTINGS: fill these in when you have them. Empty = hidden on the site. ===== */
 window.SITE={
+  testimonial:{    // a REAL quote from the client, with her permission -> shows the testimonial next to the client work
+    quote:'Manarix transformed how we present Al-Tayseer Organization online. They captured our vision with dignity and clarity, creating a fast, accessible website that highlights our impact stories and makes donating effortless for supporters inside and outside Sudan. Professional, responsive, and deeply attentive to our needs from start to finish.',
+    note:'After launch, Nidal Yousif Abdelqader, Organization director, thanked us and shared positive feedback.',  // shown until a real quote is added; clear it to hide
+    name:'Nidal Yousif Abdelqader',
+    role:'Director, Al-Tayseer Organization',
+    reviewUrl:''   // link to her Google review, if she leaves one
+  },
   phone:'',        // e.g. '+31 6 12 34 56 78'  -> shows phone links
   whatsapp:'',     // digits with country code, e.g. '31612345678' -> shows WhatsApp button
   formEndpoint:'', // e.g. 'https://formspree.io/f/abcdwxyz' -> sends the inquiry form directly
-  paymentUrl:''    // Stripe or PayPal payment link -> shows a "Pay your deposit" button
+  paymentUrl:'',   // Stripe or PayPal payment link -> shows a "Pay your deposit" button
+  instagram:'',    // full Instagram profile link -> shows the Instagram link
+  legal:{          // business details -> shown on the Legal page when filled in
+    name:'',       // registered business name
+    address:'',    // business address
+    registration:'', // company / trade registration number
+    vat:''         // VAT or tax number
+  }
 };
 // Runs only after a visitor clicks "Accept all". Put your analytics loader here (e.g. add the script tag).
 window.loadOptionalCookies=function(){
@@ -760,6 +802,19 @@ window.loadOptionalCookies=function(){
 </script>
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
+// Client feedback: a real quote (with permission) or, until then, a short factual note
+(function(){
+  var t=(window.SITE||{}).testimonial||{},q=(t.quote||'').trim(),n=(t.note||'').trim(),on=!!(q||n);
+  document.querySelectorAll('[data-show="testimonial"]').forEach(function(e){e.hidden=!on});
+  document.querySelectorAll('.client-grid').forEach(function(g){g.classList.toggle('has-t',on)});
+  if(!on)return;
+  document.querySelectorAll('[data-t="quote"]').forEach(function(e){e.textContent=q||n});
+  document.querySelectorAll('[data-t="name"]').forEach(function(e){e.textContent=q?(t.name||''):''});
+  document.querySelectorAll('[data-t="initials"]').forEach(function(e){var p=(t.name||'').trim().split(/\s+/).filter(Boolean);e.textContent=q&&p.length?(p[0][0]+(p.length>1?p[p.length-1][0]:'')).toUpperCase():''});
+  document.querySelectorAll('[data-t="role"]').forEach(function(e){e.textContent=q?(t.role||''):''});
+  document.querySelectorAll('[data-t="review"]').forEach(function(a){if(t.reviewUrl){a.href=t.reviewUrl;a.hidden=false}});
+  document.querySelectorAll('.testimonial .who').forEach(function(w){w.hidden=!q&&!t.reviewUrl;});
+})();
 // Light / dark background option
 (function(){
   var root=document.documentElement,btn=document.getElementById('themeBtn'),meta=document.querySelector('meta[name="theme-color"]');
@@ -780,7 +835,8 @@ document.getElementById('y').textContent=new Date().getFullYear();
   var c=window.SITE||{};
   function dg(v){return String(v||'').replace(/[^0-9]/g,'')}
   function show(n,on){document.querySelectorAll('[data-show="'+n+'"]').forEach(function(e){e.hidden=!on})}
-  show('phone',!!c.phone); show('whatsapp',!!c.whatsapp); show('payment',!!c.paymentUrl);
+  show('phone',!!c.phone); show('whatsapp',!!c.whatsapp); show('payment',!!c.paymentUrl); show('instagram',!!c.instagram);
+  document.querySelectorAll('[data-ig-link]').forEach(function(a){if(c.instagram)a.href=c.instagram});
   document.querySelectorAll('[data-phone-link]').forEach(function(a){if(c.phone){a.href='tel:+'+dg(c.phone);a.textContent=c.phone}});
   document.querySelectorAll('[data-wa-link]').forEach(function(a){if(c.whatsapp){a.href='https://wa.me/'+dg(c.whatsapp)}});
   document.querySelectorAll('[data-pay-link]').forEach(function(a){if(c.paymentUrl){a.href=c.paymentUrl}});

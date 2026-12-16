@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio and vision | Manarix</title>
-<meta name="description" content="Meet the team behind Manarix, our vision, and the concept websites we have designed so far.">
+<title>Portfolio | Manarix</title>
+<meta name="description" content="Websites we have built for real clients, plus the concept websites we have designed so far.">
 <script>try{if(localStorage.getItem("manarix-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://manarix.net/portfolio.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Manarix">
-<meta property="og:title" content="Portfolio and vision | Manarix">
-<meta property="og:description" content="The team behind Manarix, our vision, and the websites we have designed so far.">
+<meta property="og:title" content="Portfolio | Manarix">
+<meta property="og:description" content="Websites we have built for real clients, plus the concept websites we have designed so far.">
 <meta property="og:url" content="https://manarix.net/portfolio.html">
 <meta property="og:image" content="https://manarix.net/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Portfolio and vision | Manarix">
-<meta name="twitter:description" content="The team behind Manarix, our vision, and the websites we have designed so far.">
+<meta name="twitter:title" content="Portfolio | Manarix">
+<meta name="twitter:description" content="Websites we have built for real clients, plus the concept websites we have designed so far.">
 <meta name="twitter:image" content="https://manarix.net/og-image.png">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
@@ -376,6 +376,27 @@ footer a.soc{display:flex;margin-bottom:0}
   :root[data-theme="light"] .hero-art.has-img img{-webkit-mask-image:none;mask-image:none}
 }
 
+
+/* client work + testimonial */
+.client-grid{display:grid;grid-template-columns:minmax(0,520px);gap:28px;margin-top:40px;align-items:stretch}
+.client-grid.has-t{grid-template-columns:1fr 1fr}
+.project.client .shot{background:linear-gradient(135deg,#0f2a5f,#2F6BFF);color:#fff}
+.badge{display:inline-block;align-self:flex-start;background:rgba(47,107,255,.16);color:var(--blue2);font-size:.75rem;font-weight:600;padding:3px 10px;border-radius:999px;margin-bottom:2px}
+.testimonial{position:relative;overflow:hidden;border:1px solid var(--card-line,var(--line));border-radius:16px;background:linear-gradient(160deg,rgba(47,107,255,.10),transparent 55%),var(--card2);padding:44px 36px 32px;display:flex;flex-direction:column;justify-content:space-between;gap:26px;margin:0;box-shadow:0 18px 48px rgba(0,0,0,.28)}
+.testimonial::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--blue2),rgba(47,107,255,0))}
+.testimonial::after{content:"\201C";position:absolute;top:-6px;right:22px;font-family:Georgia,'Times New Roman',serif;font-size:9rem;line-height:1;color:var(--blue2);opacity:.16;pointer-events:none}
+.testimonial .t-eyebrow{font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--blue2);display:flex;align-items:center;gap:10px}
+.testimonial .t-eyebrow::after{content:"";height:1px;width:42px;background:currentColor;opacity:.5}
+.testimonial blockquote{position:relative;font-family:Georgia,'Iowan Old Style','Palatino Linotype',serif;font-style:italic;font-weight:400;font-size:clamp(1.02rem,1.5vw,1.17rem);line-height:1.7;letter-spacing:.003em;color:var(--soft2,var(--text));margin:0;text-wrap:pretty}
+.testimonial .who{display:flex;align-items:center;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:.92rem;padding-top:22px;border-top:1px solid var(--line)}
+.testimonial .avatar{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:1rem;letter-spacing:.04em;color:#fff;background:linear-gradient(135deg,#0f2a5f,var(--blue));box-shadow:0 0 0 3px rgba(91,140,255,.22)}
+.testimonial .who-text{display:flex;flex-direction:column;gap:2px;min-width:0}
+.testimonial .who[hidden]{display:none}
+.testimonial .who b{display:block;color:var(--strong);font-family:var(--display);font-size:1.04rem;font-weight:600}
+.testimonial a{color:var(--blue2);text-decoration:underline;font-size:.92rem}
+:root[data-theme="light"] .testimonial{box-shadow:0 1px 2px rgba(15,23,42,.05),0 14px 36px rgba(15,23,42,.08)}
+@media(max-width:560px){.testimonial{padding:38px 24px 26px}}
+@media(max-width:860px){.client-grid.has-t{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -396,8 +417,8 @@ footer a.soc{display:flex;margin-bottom:0}
     <div class="wrap menu-grid">
       <ul class="menu-links">
         <li><a href="index.html">Home</a></li>
-        <li><a href="#about">About us</a></li>
-        <li><a href="#vision">The vision</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="about.html#vision">The vision</a></li>
         <li><a href="#work">Work</a></li>
         <li><a href="index.html#pricing">Pricing</a></li>
         <li><a href="index.html#contact">Contact</a></li>
@@ -409,8 +430,8 @@ footer a.soc{display:flex;margin-bottom:0}
         <a class="soc" data-show="phone" data-phone-link href="#" hidden></a>
         <a class="soc" data-show="whatsapp" data-wa-link href="#" target="_blank" rel="noopener" hidden>WhatsApp</a>
         <h4>Legal</h4>
-        <a class="soc" href="index.html#cookies">Cookie policy</a>
-        <a class="soc" href="index.html#terms">Terms and privacy</a>
+        <a class="soc" href="legal.html#cookies">Cookie policy</a>
+        <a class="soc" href="legal.html#terms">Terms and privacy</a>
         <button type="button" class="soc linkbtn" data-cookie-settings>Cookie settings</button>
       </div>
     </div>
@@ -423,11 +444,11 @@ footer a.soc{display:flex;margin-bottom:0}
     <div class="wrap hero-grid">
       <div class="hero-copy">
       <p class="crumbs"><a href="index.html">Home</a> / Portfolio</p>
-      <h1>Our work and our thinking.</h1>
-      <p class="sub">Learn who is behind Manarix, why we do this, and the websites we have designed so far.</p>
+      <h1>Our work.</h1>
+      <p class="sub">The websites we have built for real clients, and the concept sites we designed to show our style and approach.</p>
       <div class="actions">
         <a class="btn" href="#work">See the work</a>
-        <a class="btn ghost" href="index.html#contact">Send an inquiry</a>
+        <a class="btn ghost" href="about.html">About us</a>
       </div>
       </div>
       <div class="hero-art">
@@ -467,37 +488,27 @@ footer a.soc{display:flex;margin-bottom:0}
     </div>
   </div>
 
-  <section class="alt" id="about">
+  <section id="client-work">
     <div class="wrap">
-      <h2>About us</h2>
-      <div class="prose" style="margin-top:28px">
-        <p>We're the designers and developers behind Manarix. We design and build every website ourselves, from the first sketch to launch day, so nobody stands between you and the work.</p>
-        <p>We work with small businesses and sole traders who need a clear, professional website without paying agency prices, wherever they are. We work online with clients anywhere in the world. Every inquiry is answered personally, and the people you write to are the people who build your site.</p>
-        <p>The projects below are concept websites we designed to explore different industries: flowers, hospitality, finance and food. They show how we think about layout, clarity and what a visitor should do next.</p>
+      <h2>Client work</h2>
+      <p class="lead">Websites we have built for real clients.</p>
+      <div class="client-grid">
+        <article class="project client">
+          <div class="shot"><span class="shot-name">Al-Tayseer</span><iframe src="https://www.altayseerdo.org" title="Live preview of the Al-Tayseer Organization website" loading="lazy" tabindex="-1" sandbox="allow-scripts allow-same-origin" referrerpolicy="no-referrer"></iframe></div>
+          <div class="body"><span class="badge">Client project</span><span class="meta">Organization website</span><h3><a class="stretch" href="https://www.altayseerdo.org" target="_blank" rel="noopener">Al-Tayseer Organization</a></h3><p>A website designed and built for Al-Tayseer Organization.</p><div class="card-foot"><span class="go" aria-hidden="true">Visit live site ↗</span></div></div>
+        </article>
+        <figure class="testimonial" data-show="testimonial" hidden>
+          <span class="t-eyebrow">Client feedback</span>
+          <blockquote data-t="quote"></blockquote>
+          <figcaption class="who"><span class="avatar" data-t="initials" aria-hidden="true"></span><span class="who-text"><b data-t="name"></b><span data-t="role"></span> <a data-t="review" href="#" target="_blank" rel="noopener" hidden>Read the review on Google ↗</a></span></figcaption>
+        </figure>
       </div>
-      <div class="opento">
-        <div style="flex:1 1 280px"><span class="status">Open to work opportunities</span><p>Alongside Manarix, we're open to work opportunities. If you have a role, a project or a collaboration in mind, send us a message and tell us what you're looking for.</p></div>
-        <a class="btn" href="index.html#contact">Get in touch</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="vision">
-    <div class="wrap">
-      <h2>The vision behind Manarix</h2>
-      <p class="lead">A good website should be within reach of every small business, not only those with an agency budget.</p>
-      <div class="cols3">
-        <div class="item"><h3>Clear</h3><p>Every page has a job. Visitors should quickly see who you are, what you offer and what to do next.</p></div>
-        <div class="item"><h3>Affordable</h3><p>Fixed packages from €200 to €1,500, with the scope and price agreed before any work starts.</p></div>
-        <div class="item"><h3>Personal</h3><p>The people who answer your inquiry also build your site and stay your point of contact until launch.</p></div>
-      </div>
-      <p class="lead" style="margin-top:12px">The Manarix logo is a light with a beam: a simple signal that helps the right customers find you.</p>
     </div>
   </section>
 
   <section class="alt" id="work">
     <div class="wrap">
-      <h2>Work</h2>
+      <h2>Concept projects</h2>
       <p class="lead">Every project below is a concept website we designed and built, using sample content. Open any card to visit the live site. The blue button shows the package price for a similar site.</p>
       <div class="projects two">
         <article class="project p1">
@@ -541,16 +552,16 @@ footer a.soc{display:flex;margin-bottom:0}
         <a class="logo" href="index.html" aria-label="Manarix home" style="margin-bottom:14px"><span class="logo-img" role="img" aria-label="Manarix"></span></a>
         <p>Affordable websites for small businesses, wherever you are.</p>
         <a href="mailto:hello@manarix.net" style="margin-top:14px">hello@manarix.net</a>
-        <a class="soc" href="https://www.instagram.com/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>Instagram</a>
+        <a class="soc" data-show="instagram" data-ig-link href="#" target="_blank" rel="noopener" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>Instagram</a>
         <a class="soc" href="https://www.linkedin.com/company/manarixinfonet/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10v8M6 6.5v.01M10.5 18v-8M10.5 13.5a3.5 3.5 0 0 1 7 0V18"/></svg>LinkedIn</a>
       </div>
       <div><h4>Services</h4><a href="index.html#pricing">Starter</a><a href="index.html#pricing">Essential</a><a href="index.html#pricing">Business</a><a href="index.html#pricing">Complete</a></div>
-      <div><h4>Company</h4><a href="portfolio.html#about">About</a><a href="index.html#work">Concept projects</a><a href="portfolio.html">Portfolio</a><a href="index.html#process">Process</a><a href="index.html#faq">FAQ</a><a href="index.html#contact">Contact</a></div>
+      <div><h4>Company</h4><a href="about.html">About</a><a href="index.html#work">Concept projects</a><a href="portfolio.html">Portfolio</a><a href="index.html#process">Process</a><a href="index.html#faq">FAQ</a><a href="index.html#contact">Contact</a></div>
       <div><h4>Contact</h4><a href="mailto:hello@manarix.net">hello@manarix.net</a><a data-show="phone" data-phone-link href="#" hidden></a><a data-show="whatsapp" data-wa-link href="#" target="_blank" rel="noopener" hidden>WhatsApp</a></div>
     </div>
     <div class="legal">
       <span>© <span id="y">2026</span> Manarix.</span>
-      <span><a href="index.html#terms">Terms</a><a href="index.html#privacy">Privacy policy</a><a href="index.html#cookies">Cookies</a><a href="#" data-cookie-settings>Cookie settings</a></span>
+      <span><a href="legal.html#terms">Terms</a><a href="legal.html#privacy">Privacy policy</a><a href="legal.html#cookies">Cookies</a><a href="legal.html#business">Business details</a><a href="#" data-cookie-settings>Cookie settings</a></span>
     </div>
   </div>
 </footer>
@@ -558,7 +569,7 @@ footer a.soc{display:flex;margin-bottom:0}
 <a class="wa-float" data-show="whatsapp" data-wa-link href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" hidden><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16.04 4C9.4 4 4.03 9.3 4.03 15.83c0 2.1.56 4.15 1.62 5.95L4 28l6.4-1.67a12.1 12.1 0 0 0 5.64 1.4c6.64 0 12.02-5.3 12.02-11.83C28.06 9.3 22.68 4 16.04 4Zm0 21.7c-1.8 0-3.55-.48-5.08-1.38l-.36-.21-3.8 1 1.02-3.7-.24-.38a9.6 9.6 0 0 1-1.5-5.2c0-5.3 4.4-9.6 9.96-9.6 5.55 0 9.96 4.3 9.96 9.6 0 5.3-4.4 9.87-9.96 9.87Zm5.5-7.2c-.3-.15-1.8-.88-2.07-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.96 1.18-.17.2-.35.23-.65.08-.3-.15-1.27-.46-2.42-1.46-.9-.78-1.5-1.75-1.67-2.05-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.52-.08-.15-.68-1.6-.93-2.2-.25-.57-.5-.5-.68-.5h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1-1.05 2.45s1.08 2.85 1.23 3.05c.15.2 2.1 3.2 5.1 4.5.7.3 1.27.5 1.7.62.72.22 1.37.2 1.88.12.58-.08 1.78-.72 2.03-1.42.25-.7.25-1.3.18-1.42-.08-.12-.28-.2-.58-.35Z"/></svg></a>
 
 <div class="cookie" id="cookieBar" role="dialog" aria-label="Cookie notice" hidden>
-  <p>This site uses essential cookies to work. With your permission, we may also use optional cookies to understand how visitors use the site. See the <a href="index.html#cookies">cookie policy</a>.</p>
+  <p>This site uses essential cookies to work. With your permission, we may also use optional cookies to understand how visitors use the site. See the <a href="legal.html#cookies">cookie policy</a>.</p>
   <div class="row">
     <button class="btn" type="button" id="cookieAccept">Accept all</button>
     <button class="btn ghost" type="button" id="cookieEssential">Essential only</button>
@@ -568,10 +579,24 @@ footer a.soc{display:flex;margin-bottom:0}
 <script>
 /* ===== SITE SETTINGS: fill these in when you have them. Empty = hidden on the site. ===== */
 window.SITE={
+  testimonial:{    // a REAL quote from the client, with her permission -> shows the testimonial next to the client work
+    quote:'Manarix transformed how we present Al-Tayseer Organization online. They captured our vision with dignity and clarity, creating a fast, accessible website that highlights our impact stories and makes donating effortless for supporters inside and outside Sudan. Professional, responsive, and deeply attentive to our needs from start to finish.',
+    note:'After launch, Nidal Yousif Abdelqader, Organization director, thanked us and shared positive feedback.',  // shown until a real quote is added; clear it to hide
+    name:'Nidal Yousif Abdelqader',
+    role:'Director, Al-Tayseer Organization',
+    reviewUrl:''   // link to her Google review, if she leaves one
+  },
   phone:'',        // e.g. '+31 6 12 34 56 78'  -> shows phone links
   whatsapp:'',     // digits with country code, e.g. '31612345678' -> shows WhatsApp button
   formEndpoint:'', // e.g. 'https://formspree.io/f/abcdwxyz' -> sends the inquiry form directly
-  paymentUrl:''    // Stripe or PayPal payment link -> shows a "Pay your deposit" button
+  paymentUrl:'',   // Stripe or PayPal payment link -> shows a "Pay your deposit" button
+  instagram:'',    // full Instagram profile link -> shows the Instagram link
+  legal:{          // business details -> shown on the Legal page when filled in
+    name:'',       // registered business name
+    address:'',    // business address
+    registration:'', // company / trade registration number
+    vat:''         // VAT or tax number
+  }
 };
 // Runs only after a visitor clicks "Accept all". Put your analytics loader here (e.g. add the script tag).
 window.loadOptionalCookies=function(){
@@ -580,6 +605,19 @@ window.loadOptionalCookies=function(){
 </script>
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
+// Client feedback: a real quote (with permission) or, until then, a short factual note
+(function(){
+  var t=(window.SITE||{}).testimonial||{},q=(t.quote||'').trim(),n=(t.note||'').trim(),on=!!(q||n);
+  document.querySelectorAll('[data-show="testimonial"]').forEach(function(e){e.hidden=!on});
+  document.querySelectorAll('.client-grid').forEach(function(g){g.classList.toggle('has-t',on)});
+  if(!on)return;
+  document.querySelectorAll('[data-t="quote"]').forEach(function(e){e.textContent=q||n});
+  document.querySelectorAll('[data-t="name"]').forEach(function(e){e.textContent=q?(t.name||''):''});
+  document.querySelectorAll('[data-t="initials"]').forEach(function(e){var p=(t.name||'').trim().split(/\s+/).filter(Boolean);e.textContent=q&&p.length?(p[0][0]+(p.length>1?p[p.length-1][0]:'')).toUpperCase():''});
+  document.querySelectorAll('[data-t="role"]').forEach(function(e){e.textContent=q?(t.role||''):''});
+  document.querySelectorAll('[data-t="review"]').forEach(function(a){if(t.reviewUrl){a.href=t.reviewUrl;a.hidden=false}});
+  document.querySelectorAll('.testimonial .who').forEach(function(w){w.hidden=!q&&!t.reviewUrl;});
+})();
 // Light / dark background option
 (function(){
   var root=document.documentElement,btn=document.getElementById('themeBtn'),meta=document.querySelector('meta[name="theme-color"]');
@@ -600,7 +638,8 @@ document.getElementById('y').textContent=new Date().getFullYear();
   var c=window.SITE||{};
   function dg(v){return String(v||'').replace(/[^0-9]/g,'')}
   function show(n,on){document.querySelectorAll('[data-show="'+n+'"]').forEach(function(e){e.hidden=!on})}
-  show('phone',!!c.phone); show('whatsapp',!!c.whatsapp); show('payment',!!c.paymentUrl);
+  show('phone',!!c.phone); show('whatsapp',!!c.whatsapp); show('payment',!!c.paymentUrl); show('instagram',!!c.instagram);
+  document.querySelectorAll('[data-ig-link]').forEach(function(a){if(c.instagram)a.href=c.instagram});
   document.querySelectorAll('[data-phone-link]').forEach(function(a){if(c.phone){a.href='tel:+'+dg(c.phone);a.textContent=c.phone}});
   document.querySelectorAll('[data-wa-link]').forEach(function(a){if(c.whatsapp){a.href='https://wa.me/'+dg(c.whatsapp)}});
   document.querySelectorAll('[data-pay-link]').forEach(function(a){if(c.paymentUrl){a.href=c.paymentUrl}});
