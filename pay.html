@@ -509,10 +509,11 @@ footer a.soc{display:flex;margin-bottom:0}
 <a class="wa-float" data-show="whatsapp" data-wa-link href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" hidden><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16.04 4C9.4 4 4.03 9.3 4.03 15.83c0 2.1.56 4.15 1.62 5.95L4 28l6.4-1.67a12.1 12.1 0 0 0 5.64 1.4c6.64 0 12.02-5.3 12.02-11.83C28.06 9.3 22.68 4 16.04 4Zm0 21.7c-1.8 0-3.55-.48-5.08-1.38l-.36-.21-3.8 1 1.02-3.7-.24-.38a9.6 9.6 0 0 1-1.5-5.2c0-5.3 4.4-9.6 9.96-9.6 5.55 0 9.96 4.3 9.96 9.6 0 5.3-4.4 9.87-9.96 9.87Zm5.5-7.2c-.3-.15-1.8-.88-2.07-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.96 1.18-.17.2-.35.23-.65.08-.3-.15-1.27-.46-2.42-1.46-.9-.78-1.5-1.75-1.67-2.05-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.52-.08-.15-.68-1.6-.93-2.2-.25-.57-.5-.5-.68-.5h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1-1.05 2.45s1.08 2.85 1.23 3.05c.15.2 2.1 3.2 5.1 4.5.7.3 1.27.5 1.7.62.72.22 1.37.2 1.88.12.58-.08 1.78-.72 2.03-1.42.25-.7.25-1.3.18-1.42-.08-.12-.28-.2-.58-.35Z"/></svg></a>
 
 <div class="cookie" id="cookieBar" role="dialog" aria-label="Cookie notice" hidden>
-  <p>This site uses essential cookies to work. With your permission, I may also use optional cookies to understand how visitors use the site. See the <a href="legal.html#cookies">cookie policy</a>.</p>
+  <p>This site stores only what it needs to work and to remember your choices. No analytics or advertising cookies are loaded. See the <a href="legal.html#cookies">cookie policy</a>.</p>
   <div class="row">
-    <button class="btn" type="button" id="cookieAccept">Accept all</button>
-    <button class="btn ghost" type="button" id="cookieEssential">Essential only</button>
+    <button class="btn" type="button" id="cookieAccept">OK</button>
+    <!-- If analytics is ever added: show this second button again ("Essential only"), relabel OK as "Accept all", and put the loader in window.loadOptionalCookies. -->
+    <button class="btn ghost" type="button" id="cookieEssential" hidden>Essential only</button>
   </div>
 </div>
 
@@ -561,7 +562,7 @@ document.getElementById('y').textContent=new Date().getFullYear();
   show('phone',!!c.phone); show('whatsapp',!!c.whatsapp); show('payment',!!c.paymentUrl); show('instagram',!!c.instagram);
   document.querySelectorAll('[data-ig-link]').forEach(function(a){if(c.instagram)a.href=c.instagram});
   document.querySelectorAll('[data-phone-link]').forEach(function(a){if(c.phone){a.href='tel:+'+dg(c.phone);a.textContent=c.phone}});
-  document.querySelectorAll('[data-wa-link]').forEach(function(a){if(c.whatsapp){a.href='https://wa.me/'+dg(c.whatsapp)}});
+  document.querySelectorAll('[data-wa-link]').forEach(function(a){if(c.whatsapp){a.href='https://wa.me/'+dg(c.whatsapp)+'?text='+encodeURIComponent('Hi Manarix, I would like to ask about a website.')}});
   document.querySelectorAll('[data-pay-link]').forEach(function(a){if(c.paymentUrl){a.href=c.paymentUrl}});
 })();
 // Menu: works without JS (checkbox); this just closes it after a tap
